@@ -1,4 +1,8 @@
 ## Git for Windows
+### Installation
+1    Download git from: [git-for-windows.github.io](Git for Windows)
+
+2    Run the installer and choose your preferred settings (i.e GIT Bash or CMD etc)
 ### Set PATH environment variable
 1    Go to "System" through search bar.
 
