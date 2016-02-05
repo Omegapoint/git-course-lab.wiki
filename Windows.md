@@ -21,6 +21,29 @@ Sourcetree can be downloaded here: [SourceTree](https://www.sourcetreeapp.com/)
 
     gem install githug
 
+### Starting the Game
+
+After the gem is installed change directory to the location where you want the game-related assets to be stored.
+Then run `githug`:
+
+    githug
+
+You will be prompted to create a directory.
+
+    No githug directory found, do you wish to create one? [yn]
+
+Type `y` (yes) to continue, `n` (no) to cancel and quit Githug.
+
+### Commands
+
+Githug has 4 game commands:
+
+ * play - The default command, checks your solution for the current level
+ * hint - Gives you a hint (if available) for the current level
+ * reset - Reset the current level or reset the level to a given name or path
+ * levels - List all the levels
+
+
 ## Git Flow
 Gif Flow can be used in SourceTree with no additional configuration required.
 
