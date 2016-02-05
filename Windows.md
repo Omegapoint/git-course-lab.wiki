@@ -1,4 +1,4 @@
-#Installation notes for Mac OS
+#Installation notes for Windows
 
 ### Git
 
