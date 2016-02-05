@@ -19,9 +19,7 @@ Sourcetree can be downloaded here: [SourceTree](https://www.sourcetreeapp.com/)
 
 2    When installation is completed githug can be installed from PowerShell or CMD by the following command:
 
-    ----
     gem install githug
-    ----
 
 ## Git Flow
 Gif Flow can be used in SourceTree with no additional configuration required.
