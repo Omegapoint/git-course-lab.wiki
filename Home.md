@@ -1,6 +1,6 @@
 Welcome to the git-course-lab wiki!
 
-##Git Lab instructions
+###Git Lab instructions
 
 Install and initialise git flow.
 It can be done via command line (requires installing git flow) or through SourceTree (no extra installation)
