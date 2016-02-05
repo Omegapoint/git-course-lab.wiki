@@ -1,0 +1,15 @@
+#Installation notes for Mac OS
+
+###Git
+There are several ways to install Git on a Mac. The easiest is probably to install the Xcode Command Line Tools. On Mavericks (10.9) or above you can do this simply by trying to run git from the Terminal the very first time. If you don’t have it installed already, it will prompt you to install it.
+
+###Github
+* Follow sign-up procedure on Github
+* Generate and upload keys as described in [Github guide](https://help.github.com/articles/generating-an-ssh-key/)
+
+###Githug
+* Verify that Ruby is installed (1.8.7 or higher)
+*
+
+###SourceTree
+Sourcetree installation is pretty straightforward. Download a .dmg file and extract to Applications.
