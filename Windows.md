@@ -4,9 +4,9 @@
 
 2    From there, select “Advanced system settings” → “Environment Variables”.
 
-3    -    In case the PATH variable is already set edit and append the bin directory location of your git installation.
+3    In case the PATH variable is already set edit and append the bin directory location of your git installation.
 
-     -    Else, create a new variable named PATH and set the bin directory location of your git installation as value.
+    Else, create a new variable named PATH and set the bin directory location of your git installation as value.
 
 ## Git Flow
 Gif Flow can be used in SourceTree with no additional configuration required.
