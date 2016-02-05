@@ -9,7 +9,8 @@ There are several ways to install Git on a Mac. The easiest is probably to insta
 
 ###Githug
 * Verify that Ruby is installed (1.8.7 or higher)
-*
+* Run command `gem install githug`
+* Test that installation succeeded by running `githug` command in the console.
 
 ###SourceTree
 Sourcetree installation is pretty straightforward. Download a .dmg file and extract to Applications.
