@@ -1,16 +1,15 @@
 #Feedback JKP 17.1
 Bra:
--Att ni var två personer med helt olika ingångsvinklar och synsätt både på Git (bash vs GUI) och presentationen (noggranna basics vs hoppa till mer advanced) och ni kunde avlasta varrandra lite att förklara hur teori hänger ihop med vad man gör i praktiken.
--Att ni tog er tid och besvarade frågor vi hade, t.ex angående stash.
--Att vi hade en specifik tid (tisdag morgon) då vi hade kunnat få hjälp med Ruby och eller om GitHug strulat...
--Förklaringen av Rebase vs Merge (även om sliden var meningslös).
+* Att ni var två personer med helt olika ingångsvinklar och synsätt både på Git (bash vs GUI) och presentationen (noggranna basics vs hoppa till mer advanced) och ni kunde avlasta varrandra lite att förklara hur teori hänger ihop med vad man gör i praktiken.
+* Att ni tog er tid och besvarade frågor vi hade, t.ex angående stash.
+* Att vi hade en specifik tid (tisdag morgon) då vi hade kunnat få hjälp med Ruby och eller om GitHug strulat...
+* Förklaringen av Rebase vs Merge (även om sliden var meningslös).
 
 Mindre bra:
--Lång introduktionstid innan vi kom fram till key-take away. De 3 utvecklingsapproacherna trunk, feature-branch och git-flow och Rebase vs Merge. Det var svårt att fokusera för det blev väl långrandigt ett  tag.
--Alla slides var inte meningsfulla, skär ner till de som faktiskt är meningsfulla och prata längre kring dem. Hjälper fokus.
--Att visa hur man gör lite grejor i ett GUI var inte speciellt meningsfullt. Hade det inte varit bättre med en övning där vi alla från våra egna maskiner och jobba mot test-repot. Pröva en merge-conflict som ni förberett?
--För lite tid till GitHug som jag tycker verkar vara ett bra vertyg. Förslag är att ha det som en HW till lvl 30 innan lektionen och sedan kan man göra klart de sista nivåerna tillsammans. Det var väldigt bra med Elias som stöd för att lösa de senare nivåerna.
-
+* Lång introduktionstid innan vi kom fram till key-take away. De 3 utvecklingsapproacherna trunk, feature-branch och git-flow och Rebase vs Merge. Det var svårt att fokusera för det blev väl långrandigt ett  tag.
+* Alla slides var inte meningsfulla, skär ner till de som faktiskt är meningsfulla och prata längre kring dem. Hjälper fokus.
+* Att visa hur man gör lite grejor i ett GUI var inte speciellt meningsfullt. Hade det inte varit bättre med en övning där vi alla från våra egna maskiner och jobba mot test-repot. Pröva en merge-conflict som ni förberett?
+* För lite tid till GitHug som jag tycker verkar vara ett bra vertyg. Förslag är att ha det som en HW till lvl 30 innan lektionen och sedan kan man göra klart de sista nivåerna tillsammans. Det var väldigt bra med Elias som stöd för att lösa de senare nivåerna.
 
 #Feedback JKP 16.2
 * Förklarade bra med bilder hur sakerhängde ihop
